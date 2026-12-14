@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 Eloise-Stephanie (https://github.com/Eloise-Stephanie)
 
-This work (the "Software" and any accompanying files in this repository) is made available under the terms below. By using, copying, modifying or sharing the Software, you agree to these terms.
+This work (the "Software" and any accompanying files in this repository) is made available under the terms below. By using, copying, modifying or sharing the Software, you agree to these terms. You also agree to all future versions of the licence, and agree to update any usage that violates future versions within 30 days of discovery.
 
 ## 1. Permissions
 
