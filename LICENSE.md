@@ -22,7 +22,11 @@ You must comply with all of the following:
 
 3. **ShareAlike.** If you modify the Software, or build upon it in a way that creates a derivative work, you must distribute your version under this same licence (or a licence expressly stated by Eloise-Stephanie to be compatible with it). You must include a copy of this licence with any copy or version you distribute.
 
-4. **No additional restrictions.** You may not apply legal terms or technological measures that legally restrict others from doing anything this licence permits.
+4. **Non-political use only.** You may not use the Software, or any modified version of it, for the promotion of any real-world politician, political party, or political ideology.
+
+5. **No additional restrictions.** You may not apply legal terms or technological measures that legally restrict others from doing anything this licence permits.
+
+Any of the above conditions can be violated only if you receive written permission from GitHub user Eloise-Stephanie.
 
 ## 3. Commercial licensing
 
@@ -35,3 +39,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## 5. Limitation of liability
 
 IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## 6. Revocation
+
+GitHub user Eloise-Stephanie reserves the right to revoke any freedoms granted to you by this licence for any reason.
